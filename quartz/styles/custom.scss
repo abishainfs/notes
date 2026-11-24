@@ -568,3 +568,22 @@ body .search > .search-container {
     }
   }
 }
+
+// Underlines written as <u> in a note (e.g. Of a Designer): a fine rule, like print.
+article u {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: color-mix(in srgb, currentColor 70%, transparent);
+}
+
+// Source and footnote lines under a reading.
+article p.ofad-source {
+  color: var(--gray);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0.4rem 0;
+}
+article p.ofad-source:first-of-type {
+  margin-top: 2.5rem;
+}
