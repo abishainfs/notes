@@ -93,7 +93,6 @@ const cleanBody = (body) => {
 const contentDir = path.join(repo, "content")
 fs.rmSync(contentDir, { recursive: true, force: true })
 fs.mkdirSync(contentDir)
-fs.copyFileSync(path.join(repo, "site-home.md"), path.join(contentDir, "index.md"))
 
 for (const { file, fm, body } of published) {
   const kept = blocks(fm)
@@ -102,6 +101,34 @@ for (const { file, fm, body } of published) {
   const head = kept.length ? `---\n${kept.join("\n")}\n---\n` : ""
   fs.writeFileSync(path.join(contentDir, file), head + cleanBody(body))
 }
+
+// The home page: site-home.md, then a list of everything published. Own notes first, then reading notes with their authors.
+const written = fs.readdirSync(contentDir).filter((f) => f.endsWith(".md"))
+const rows = written.map((file) => {
+  const [, body] = splitNote(fs.readFileSync(path.join(contentDir, file), "utf8"))
+  const name = file.slice(0, -3)
+  const named = body.match(/^Author:\s*(.+)$/m)
+  if (named) return { name, own: false, by: named[1].trim() }
+  if (!/^## Highlights\s*$/m.test(body)) return { name, own: true }
+  // First line of a reading note: *subtitle* · author · publisher. The subtitle, in italics, is optional.
+  const parts = (body.trim().split("\n")[0] ?? "").split(" · ").map((s) => s.trim())
+  const author = (/^[*_]/.test(parts[0]) && parts[1] ? parts[1] : parts[0]).replace(/[*_]/g, "").split(", ").filter((s, i, all) => all.indexOf(s) === i).join(", ")
+  return { name, own: false, by: author.length < 60 && !author.startsWith("#") ? author : "" }
+})
+const byName = (a, b) => a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: "base" })
+// Written as full addresses, so this list doesn't tie every note to the home page in the graph and backlinks.
+const site = fs.readFileSync(path.join(repo, "quartz.config.yaml"), "utf8").match(/baseUrl:\s*(\S+)/)[1]
+const slug = (name) =>
+  encodeURI(name.toLowerCase().replace(/\s/g, "-").replace(/&/g, "-and-").replace(/%/g, "-percent").replace(/[?#]/g, "")).replace(/\(/g, "%28").replace(/\)/g, "%29")
+const line = (r) => `- [${r.name}](https://${site}/${slug(r.name)})${r.by ? ` <span class="by">${r.by.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</span>` : ""}`
+const list = (heading, own) => {
+  const found = rows.filter((r) => r.own === own).sort(byName)
+  return found.length ? `\n\n## ${heading}\n\n${found.map(line).join("\n")}` : ""
+}
+fs.writeFileSync(
+  path.join(contentDir, "index.md"),
+  fs.readFileSync(path.join(repo, "site-home.md"), "utf8").trimEnd() + list("notes", true) + list("reading", false) + "\n",
+)
 
 for (const image of images) {
   const source = path.join(vault, "Attachments", image)

@@ -8,20 +8,20 @@ configuration:
   theme:
     cdnCaching: true
     typography:
-      header: Newsreader
+      header: EB Garamond
       body: Inter
       code: JetBrains Mono
     colors:
       lightMode:
-        light: "#fafafa"         # Page background
-        lightgray: "#e4e4e7"     # Rules and borders
-        gray: "#71717a"          # Muted metadata
-        darkgray: "#3f3f46"      # Body text
-        dark: "#18181b"          # Headings
-        secondary: "#6d3fc4"     # Links, active item
-        tertiary: "#512da8"      # Link hover
-        highlight: "rgba(109, 63, 196, 0.08)"
-        textHighlight: "rgba(109, 63, 196, 0.16)"
+        light: "#ffffff"         # Page background
+        lightgray: "#d4d4d4"     # Rules and borders
+        gray: "#6e6e6e"          # Muted metadata
+        darkgray: "#262626"      # Body text
+        dark: "#262626"          # Headings
+        secondary: "#8a00eb"     # Links, active item
+        tertiary: "#6a1fd0"      # Link hover
+        highlight: "rgba(138, 0, 235, 0.06)"
+        textHighlight: "rgba(138, 0, 235, 0.14)"
       darkMode:
         light: "#18181b"
         lightgray: "#2e2e33"
@@ -106,7 +106,7 @@ plugins:
       useThemeFonts: false
       fontOrigin: googleFonts
       header:
-        name: Newsreader
+        name: EB Garamond
         weights: [400, 500, 600]
         includeItalic: true
       body:
@@ -159,7 +159,7 @@ plugins:
   - source: github:quartz-community/tag-page
     enabled: true
   - source: github:quartz-community/explorer
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 50
@@ -232,7 +232,8 @@ plugins:
   - source: github:quartz-community/footer
     enabled: true
     options:
-      links: {}
+      links:
+        abishai.in: https://www.abishai.in
   - source: github:quartz-community/recent-notes
     enabled: false
   - source: github:quartz-community/spacer

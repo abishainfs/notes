@@ -3,3 +3,93 @@ title: Field Notes
 ---
 
 Welcome to Field Notes.
+
+## notes
+
+- [12-10 Care Conversations with Amber](https://notes.abishai.in/12-10-care-conversations-with-amber)
+- [Decentralisation of Opticians and Eyecare](https://notes.abishai.in/decentralisation-of-opticians-and-eyecare)
+- [From human factors to human actors](https://notes.abishai.in/from-human-factors-to-human-actors)
+- [Jobs to be Done](https://notes.abishai.in/jobs-to-be-done)
+- [Juhani Pallasmaa](https://notes.abishai.in/juhani-pallasmaa)
+- [My Influences](https://notes.abishai.in/my-influences)
+- [Notes - Listening to the sociomaterial - When thinking through making extends beyond the individual](https://notes.abishai.in/notes---listening-to-the-sociomaterial---when-thinking-through-making-extends-beyond-the-individual)
+- [Of A Designer](https://notes.abishai.in/of-a-designer)
+- [People, Labour and Systems](https://notes.abishai.in/people,-labour-and-systems)
+- [Reflective Digest Notes](https://notes.abishai.in/reflective-digest-notes)
+- [Spirit of Mumbai](https://notes.abishai.in/spirit-of-mumbai)
+- [The Capsule Story](https://notes.abishai.in/the-capsule-story)
+- [Ways of Making](https://notes.abishai.in/ways-of-making)
+- [when are things "finished"?](https://notes.abishai.in/when-are-things-%22finished%22)
+
+## reading
+
+- [12 Rules for Life](https://notes.abishai.in/12-rules-for-life) <span class="by">Jordan B. Peterson</span>
+- [A Woman Looking at Men Looking at Women](https://notes.abishai.in/a-woman-looking-at-men-looking-at-women) <span class="by">Siri Hustvedt</span>
+- [Accelerated Learning for the 21st Century](https://notes.abishai.in/accelerated-learning-for-the-21st-century) <span class="by">Colin Rose</span>
+- [analogous and digital](https://notes.abishai.in/analogous-and-digital) <span class="by">otl aicher</span>
+- [Annihilation of Caste](https://notes.abishai.in/annihilation-of-caste) <span class="by">B.R. Ambedkar, Arundhati Roy, S. Anand</span>
+- [Apple in China](https://notes.abishai.in/apple-in-china) <span class="by">Patrick McGee</span>
+- [Art Objects](https://notes.abishai.in/art-objects) <span class="by">Jeanette Winterson</span>
+- [Atomic Habits](https://notes.abishai.in/atomic-habits) <span class="by">James Clear</span>
+- [Austin Kleon](https://notes.abishai.in/austin-kleon) <span class="by">Steal Like an Artist</span>
+- [Beyond Good and Evil](https://notes.abishai.in/beyond-good-and-evil) <span class="by">Friedrich Wilhelm Nietzsche</span>
+- [Build](https://notes.abishai.in/build) <span class="by">Tony Fadell</span>
+- [Care and Capitalism](https://notes.abishai.in/care-and-capitalism) <span class="by">Kathleen Lynch</span>
+- [Cognitive Surplus](https://notes.abishai.in/cognitive-surplus) <span class="by">Clay Shirky</span>
+- [Dalit Kitchens of Marathwada](https://notes.abishai.in/dalit-kitchens-of-marathwada) <span class="by">Shahu Patole</span>
+- [Deep Work](https://notes.abishai.in/deep-work) <span class="by">Cal Newport</span>
+- [Devotions](https://notes.abishai.in/devotions) <span class="by">Mary Oliver</span>
+- [Discourses, Fragments, Handbook](https://notes.abishai.in/discourses,-fragments,-handbook) <span class="by">Epictetus</span>
+- [Emotional Design](https://notes.abishai.in/emotional-design) <span class="by">Donald A. Norman</span>
+- [Enchiridion](https://notes.abishai.in/enchiridion) <span class="by">Epictetus</span>
+- [Essays (Bacon)](https://notes.abishai.in/essays-%28bacon%29) <span class="by">Francis Bacon</span>
+- [Good Products, Bad Products](https://notes.abishai.in/good-products,-bad-products) <span class="by">James L. Adams</span>
+- [Guns, Germs, and Steel](https://notes.abishai.in/guns,-germs,-and-steel) <span class="by">Jared Diamond</span>
+- [Hamlet, Prince of Denmark](https://notes.abishai.in/hamlet,-prince-of-denmark) <span class="by">William Shakespeare</span>
+- [How to Live on 24 Hours a Day](https://notes.abishai.in/how-to-live-on-24-hours-a-day) <span class="by">Arnold Bennett</span>
+- [India After Gandhi](https://notes.abishai.in/india-after-gandhi) <span class="by">Ramachandra Guha</span>
+- [India Is Broken](https://notes.abishai.in/india-is-broken) <span class="by">Ashoka Mody</span>
+- [Information Architecture](https://notes.abishai.in/information-architecture) <span class="by">Louis Rosenfeld</span>
+- [Letters From a Stoic](https://notes.abishai.in/letters-from-a-stoic) <span class="by">Seneca</span>
+- [Master of the Game](https://notes.abishai.in/master-of-the-game) <span class="by">Sidney Sheldon</span>
+- [Mastermind](https://notes.abishai.in/mastermind) <span class="by">Maria Konnikova</span>
+- [Meditations](https://notes.abishai.in/meditations) <span class="by">Marcus Aurelius</span>
+- [Mental Models](https://notes.abishai.in/mental-models) <span class="by">Indi Young</span>
+- [Napoleon](https://notes.abishai.in/napoleon) <span class="by">Andrew Roberts</span>
+- [Notes from Underground](https://notes.abishai.in/notes-from-underground) <span class="by">Fyodor Dostoevsky</span>
+- [Ornament and Crime](https://notes.abishai.in/ornament-and-crime) <span class="by">Adolf Loos</span>
+- [Pioneers of Modern Design](https://notes.abishai.in/pioneers-of-modern-design) <span class="by">Nikolaus Pevsner</span>
+- [Portuguese](https://notes.abishai.in/portuguese) <span class="by">Henry Ray</span>
+- [Practice of Everyday Life](https://notes.abishai.in/practice-of-everyday-life) <span class="by">de Certeau, Michel</span>
+- [Quicklet on Robert Greene's the 48 Laws of Power](https://notes.abishai.in/quicklet-on-robert-greene's-the-48-laws-of-power) <span class="by">Joseph Taglieri</span>
+- [Saving Capitalism From the Capitalists](https://notes.abishai.in/saving-capitalism-from-the-capitalists) <span class="by">Raghuram G Rajan</span>
+- [Slaughterhouse-Five](https://notes.abishai.in/slaughterhouse-five) <span class="by">Kurt Vonnegut</span>
+- [Speculative Everything](https://notes.abishai.in/speculative-everything) <span class="by">Anthony Dunne, Fiona Raby</span>
+- [The Architecture of Marcus Vitruvius Pollio](https://notes.abishai.in/the-architecture-of-marcus-vitruvius-pollio) <span class="by">Marcus Vitruvius Pollio</span>
+- [The Argumentative Indian](https://notes.abishai.in/the-argumentative-indian) <span class="by">Amartya Sen</span>
+- [The Comprehensive ENFP Survival Guide](https://notes.abishai.in/the-comprehensive-enfp-survival-guide) <span class="by">Heidi Priebe</span>
+- [The Decision Book](https://notes.abishai.in/the-decision-book) <span class="by">Mikael Krogerus</span>
+- [The Devil in the Kitchen](https://notes.abishai.in/the-devil-in-the-kitchen) <span class="by">Marco Pierre White</span>
+- [The Innovators Prescription](https://notes.abishai.in/the-innovators-prescription) <span class="by">Clayton Christensen</span>
+- [The Little Book of Common Sense Investing](https://notes.abishai.in/the-little-book-of-common-sense-investing) <span class="by">John C. Bogle</span>
+- [The Little Prince](https://notes.abishai.in/the-little-prince) <span class="by">Antoine de Saint Exupéry</span>
+- [The Philosophy of Design](https://notes.abishai.in/the-philosophy-of-design) <span class="by">Glenn Parsons</span>
+- [The System of Objects](https://notes.abishai.in/the-system-of-objects) <span class="by">Jean Baudrillard</span>
+- [The Unspoken Rules](https://notes.abishai.in/the-unspoken-rules) <span class="by">Gorick Ng</span>
+- [The Uses of Disorder](https://notes.abishai.in/the-uses-of-disorder) <span class="by">Richard Sennett</span>
+- [The Value of Others](https://notes.abishai.in/the-value-of-others) <span class="by">Orion Taraban</span>
+- [The War of Art](https://notes.abishai.in/the-war-of-art) <span class="by">Steven Pressfield</span>
+- [The Will to Change](https://notes.abishai.in/the-will-to-change) <span class="by">bell hooks</span>
+- [the world as design](https://notes.abishai.in/the-world-as-design) <span class="by">otl aicher</span>
+- [Thinking in Systems](https://notes.abishai.in/thinking-in-systems) <span class="by">Donella H. Meadows</span>
+- [This Is Marketing](https://notes.abishai.in/this-is-marketing) <span class="by">Seth Godin</span>
+- [Toyota Production System](https://notes.abishai.in/toyota-production-system) <span class="by">Taiichi Ohno, Norman Bodek</span>
+- [User Friendly](https://notes.abishai.in/user-friendly) <span class="by">Cliff Kuang</span>
+- [Ways of Seeing](https://notes.abishai.in/ways-of-seeing) <span class="by">John Berger</span>
+- [What is Art](https://notes.abishai.in/what-is-art) <span class="by">Leo Tolstoy</span>
+- [White Nights](https://notes.abishai.in/white-nights) <span class="by">Fyodor Dostoyevsky</span>
+- [Why Loiter](https://notes.abishai.in/why-loiter) <span class="by">Shilpa Phadke</span>
+- [Why Not Socialism](https://notes.abishai.in/why-not-socialism) <span class="by">G. A. Cohen</span>
+- [Why We Buy](https://notes.abishai.in/why-we-buy) <span class="by">Paco Underhill</span>
+- [Winter Hours](https://notes.abishai.in/winter-hours) <span class="by">Mary Oliver</span>
+- [Zero to One](https://notes.abishai.in/zero-to-one) <span class="by">Peter Thiel</span>
