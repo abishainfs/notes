@@ -1,3 +1,9 @@
+---
+tags:
+  - cept
+  - semester-7
+  - semester-8
+---
 Tony Fadell · HarperCollins
 
 ## Highlights

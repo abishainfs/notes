@@ -7,17 +7,26 @@ Welcome to Field Notes.
 ## notes
 
 - [12-10 Care Conversations with Amber](https://notes.abishai.in/12-10-care-conversations-with-amber)
+- [A New Kind of Modern](https://notes.abishai.in/a-new-kind-of-modern) <span class="by">CEPT, semester 7</span>
+- [A Stroke of Independence](https://notes.abishai.in/a-stroke-of-independence) <span class="by">CEPT, semester 6</span>
+- [Building (with) Products](https://notes.abishai.in/building-%28with%29-products) <span class="by">CEPT, semester 4</span>
+- [Cloud Gate, a Reflection into the Soul](https://notes.abishai.in/cloud-gate,-a-reflection-into-the-soul) <span class="by">CEPT, semester 6</span>
 - [Decentralisation of Opticians and Eyecare](https://notes.abishai.in/decentralisation-of-opticians-and-eyecare)
 - [From human factors to human actors](https://notes.abishai.in/from-human-factors-to-human-actors)
 - [Jobs to be Done](https://notes.abishai.in/jobs-to-be-done)
 - [Juhani Pallasmaa](https://notes.abishai.in/juhani-pallasmaa)
+- [Learnings from the Great Exhibition](https://notes.abishai.in/learnings-from-the-great-exhibition) <span class="by">CEPT, semester 4</span>
+- [Limitations of Science](https://notes.abishai.in/limitations-of-science) <span class="by">CEPT, winter school 2020</span>
 - [My Influences](https://notes.abishai.in/my-influences)
 - [Notes - Listening to the sociomaterial - When thinking through making extends beyond the individual](https://notes.abishai.in/notes---listening-to-the-sociomaterial---when-thinking-through-making-extends-beyond-the-individual)
 - [Of A Designer](https://notes.abishai.in/of-a-designer)
+- [Pehchan Kaun, Silicone](https://notes.abishai.in/pehchan-kaun,-silicone) <span class="by">CEPT, semester 7</span>
 - [People, Labour and Systems](https://notes.abishai.in/people,-labour-and-systems)
 - [Reflective Digest Notes](https://notes.abishai.in/reflective-digest-notes)
 - [Spirit of Mumbai](https://notes.abishai.in/spirit-of-mumbai)
 - [The Capsule Story](https://notes.abishai.in/the-capsule-story)
+- [The Little Dancer Aged Fourteen](https://notes.abishai.in/the-little-dancer-aged-fourteen) <span class="by">CEPT, semester 4</span>
+- [Thinking in Systems, a Reflection](https://notes.abishai.in/thinking-in-systems,-a-reflection) <span class="by">CEPT, semester 9</span>
 - [Ways of Making](https://notes.abishai.in/ways-of-making)
 - [when are things "finished"?](https://notes.abishai.in/when-are-things-%22finished%22)
 

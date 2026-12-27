@@ -25,17 +25,6 @@ hr {
   margin-inline: auto;
 }
 
-// Folder and tag pages have no right sidebar: give its column back to the content.
-.page > #quartz-body:has(> .sidebar.right:empty) {
-  @media all and ($desktop) {
-    grid-template-columns: #{$sidePanelWidth} minmax(0, 1fr) 0;
-  }
-
-  > .sidebar.right {
-    display: none;
-  }
-}
-
 .page > #quartz-body .center,
 .page > #quartz-body footer {
   box-sizing: border-box;

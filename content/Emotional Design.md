@@ -1,3 +1,8 @@
+---
+tags:
+  - cept
+  - semester-8
+---
 Donald A. Norman · Basic Books
 
 ## Highlights

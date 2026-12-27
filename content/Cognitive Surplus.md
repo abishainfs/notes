@@ -1,3 +1,8 @@
+---
+tags:
+  - cept
+  - semester-9
+---
 Clay Shirky · Penguin USA, Inc.
 
 ## Highlights

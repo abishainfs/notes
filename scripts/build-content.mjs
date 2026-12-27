@@ -105,8 +105,11 @@ for (const { file, fm, body } of published) {
 // The home page: site-home.md, then a list of everything published. Own notes first, then reading notes with their authors.
 const written = fs.readdirSync(contentDir).filter((f) => f.endsWith(".md"))
 const rows = written.map((file) => {
-  const [, body] = splitNote(fs.readFileSync(path.join(contentDir, file), "utf8"))
+  const [head, body] = splitNote(fs.readFileSync(path.join(contentDir, file), "utf8"))
   const name = file.slice(0, -3)
+  // College writing: show the semester next to it, from the tags.
+  const term = head.match(/^\s+- (semester-\d+|winter-school-\d+)$/m)?.[1].replace(/-/g, " ")
+  if (/^\s+- cept$/m.test(head) && !/^## Highlights\s*$/m.test(body)) return { name, own: true, by: `CEPT, ${term ?? "undergraduate"}` }
   const named = body.match(/^Author:\s*(.+)$/m)
   if (named) return { name, own: false, by: named[1].trim() }
   if (!/^## Highlights\s*$/m.test(body)) return { name, own: true }

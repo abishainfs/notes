@@ -1,3 +1,8 @@
+---
+tags:
+  - cept
+  - semester-7
+---
 Jean Baudrillard · Verso Books
 
 ## Highlights

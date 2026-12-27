@@ -1,6 +1,9 @@
 ---
 aliases:
   - "Speculative Everything: Design, Fiction, and Social Dreaming"
+tags:
+  - cept
+  - semester-7
 ---
 *Design, Fiction, and Social Dreaming* · Anthony Dunne, Fiona Raby
 

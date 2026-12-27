@@ -1,3 +1,8 @@
+---
+tags:
+  - cept
+  - semester-2
+---
 Steal Like an Artist · Workman Publishing Company
 
 ## Highlights

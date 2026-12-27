@@ -1,3 +1,8 @@
+---
+tags:
+  - cept
+  - semester-9
+---
 Louis Rosenfeld · O'Reilly Media
 
 ## Highlights

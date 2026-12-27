@@ -1,6 +1,10 @@
 ---
 aliases:
   - "The Architecture of Marcus Vitruvius Pollio, tr. by J. Gwilt"
+tags:
+  - cept
+  - semester-7
+  - semester-8
 ---
 Marcus Vitruvius Pollio
 

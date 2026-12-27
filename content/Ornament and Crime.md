@@ -1,3 +1,8 @@
+---
+tags:
+  - cept
+  - semester-4
+---
 Adolf Loos · Penguin Books Ltd
 
 ## Highlights

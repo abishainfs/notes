@@ -1,6 +1,9 @@
 ---
 aliases:
   - "Toyota Production System: Beyond Large-Scale Production"
+tags:
+  - cept
+  - semester-7
 ---
 *Beyond Large-Scale Production* · Taiichi Ohno, Norman Bodek, Norman Bodek
 

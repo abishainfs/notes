@@ -1,6 +1,9 @@
 ---
 aliases:
   - "Mental Models: Aligning Design Strategy with Human Behavior"
+tags:
+  - cept
+  - semester-9
 ---
 *Aligning Design Strategy with Human Behavior* · Indi Young · Rosenfeld Media
 

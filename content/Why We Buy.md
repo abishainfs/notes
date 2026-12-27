@@ -1,3 +1,8 @@
+---
+tags:
+  - cept
+  - semester-8
+---
 Paco Underhill · Simon & Schuster
 
 ## Highlights

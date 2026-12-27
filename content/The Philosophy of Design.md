@@ -1,3 +1,8 @@
+---
+tags:
+  - cept
+  - semester-6
+---
 Glenn Parsons · Wiley
 
 ## Highlights
