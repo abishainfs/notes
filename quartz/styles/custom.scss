@@ -902,12 +902,3 @@ body[data-slug="index"] {
 @media (prefers-reduced-motion: no-preference) {
   article a:not(.tag-link) { transition: none; }
 }
-
-// Small diagrams drawn for the notes: one square, the same size on every page.
-article img[src*="diagram---"] {
-  display: block;
-  width: min(100%, 24rem);
-  height: auto;
-  margin: 2rem 0;
-  border-radius: 0;
-}

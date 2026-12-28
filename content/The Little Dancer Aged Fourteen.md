@@ -12,6 +12,4 @@ Degas’ fascination with the ballet makes him quite well prepared to attempt at
 
 The choice of stance is quite critical to conveying this feeling, where her body is not in a casual pose, but quite in the mood of the ballet. This snapshot of hers portrays a glimpse of the human, in a seemingly ethereal ballet dancer. Their movements which we are so awed by are made possible due to this moment, which Degas shares with us. The fluidity and organic nature of the tutu contrasts so well with the solid bronze, in a sort of magic trick—where the fluid body has been frozen in time, while the hair and the clothes are reality paused. To me, the distressing of the tutu and the bronze convey the feeling of exhaustion and human-ness. He could have made it from a very hard material, like marble, to capture it in the traditional flawless way, but he chose to reveal this other side of beauty and it is done so well.
 
-![A flowing line stops for a moment, flat, and then flows on.](Images/Diagram%20-%20reality%20paused.svg)
-
 see also: [[Cloud Gate, a Reflection into the Soul]]

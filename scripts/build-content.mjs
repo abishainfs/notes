@@ -60,6 +60,8 @@ const convertLinks = (text) =>
     .replace(/(?<!!)\[([^\]]+)\]\((?!https?:|mailto:|#)[^)]*\)/g, "$1")
 
 const cleanBody = (body) => {
+  // Everything below this line in a note stays off the site.
+  body = body.split("%% private below %%")[0]
   const lines = []
   let quoteDraft = false
   let skipping = false
