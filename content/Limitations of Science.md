@@ -12,6 +12,8 @@ Another tough nut for science is the metaphysics of biology: what constitutes co
 
 This brings us to another big limitation: technology. Since we were always limited by our sense data, we developed techne to amplify our sensitivity and perceptibility towards any observable phenomena. Many discoveries were direct consequences of a technological leap such as Galileo’s confirmation of the heliocentric model (telescopes), discovery of the cell by Hooke (microscope) and most recently the Large Hadron Collider and the discovery of the Higgs-Boson. Our current theories stand until technology allows us to probe further and refine them—this is how we overcome this limitation, and also the first point.
 
+![A circle of filled dots we can sense, a wider dashed circle that technology opens up, and faint dots outside both.](Images/Diagram%20-%20beyond%20the%20senses.svg)
+
 This cycle of hypotheses, contrary observations and new hypotheses captures the “fragility” of empirical observations—It is all considered true until we find the metaphorical black swan. It is not so rosy when such paradigm shifts occur (inevitably) and our fundamental beliefs are broken and new ones replace them.
 
 This brings us to the other side, pure deduction or rationalism. Truths arrived at deductively are universally true, and no contrary observation can refute them since they already consider all of them; but the rationalists have a small number of such truths (some of which are self-evident) and the rest of the universe is really unique to each of them since they argue that we are all viewing our own version of reality, which quite possibly is nothing but a fever dream!

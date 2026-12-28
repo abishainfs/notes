@@ -18,6 +18,8 @@ But not to forget- those working-class people who went to factories to work all 
 
 This led to the development of products that were consciously designed to fit the Idea of home as a place for “anything but work”.
 
+![First, living and working share one house. Then work moves out to the factory.](Images/Diagram%20-%20home%20and%20work.svg)
+
 ## The Sideboard
 
 The sideboard is the first of a trend of “Art Furnishings” that came to be as a response to the excess ornamentation of the Victorian furniture that was considered to be the standard. This was a small part of the overall aesthetic movement, which included people like Godwin, Christopher Dresser to some extent, even William Morris. They wanted to get back the joy of craftsmanship and ornamentation in an honest way, not in pick-and-drop fashion that was practiced then. Each furniture piece in a Victorian room would be ornamented to the gills, and leave no room for the material, the craftsman or the object as a whole, to speak.

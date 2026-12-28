@@ -6,6 +6,8 @@ The eureka moment for us was when we thought of putting the three maps together.
 
 The 'hot potato' question time was fruitful and provocative. Discussing questions that may not have come up during the activity was necessary, since the activity developed into a reason-heavy causal chain of actors and motivations. Questions such as 'your chain showed what, but did it explain why?' were formulated on the assumption that participants would focus on 'actors' but it was not so, and we had to reframe and give some context on what ANT sets out to do.
 
+![Above, five actors in one straight chain. Below, the same kind of actors joined in many directions.](Images/Diagram%20-%20chain%20or%20network.svg)
+
 **What new insights did we come to?**
 
 We planned the session with no real idea what kinds of answers people would come up with, and we were challenged by the result! In a way, they translated it into an anti-ANT activity, giving concrete reasons and stories behind each actor. The insight here was that our questions and facilitation must be ready for all kinds of outcomes, and we did pivot well during the second phase.

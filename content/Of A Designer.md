@@ -13,6 +13,8 @@ Perhaps, to the uninformed, it may appear unaccountable that a person should be 
 
 Since, therefore, few people are thus gifted, and yet it is required of the designer to be generally well informed, and it is manifest he cannot hope to excel in each, I beseech you, O Cæsar, and those who read this my work, to pardon and overlook grammatical errors; for I write neither as an accomplished philosopher, an eloquent rhetorician, nor an expert grammarian, **but as a designer •**
 
+![Practice and theory join in the designer, who branches out to geometry, optics, figures, history, philosophy, music, law and physic.](Images/Diagram%20-%20parents%20of%20design.svg)
+
 <p class="ofad-source">Pollio, M. V., Cesariano, C., Bruschi, A., &amp; Fiore, F. P. (1981). On The Architect. In <em>De Architectura</em>. essay, Ed. Il Polifilo.</p>
 
 <p class="ofad-source"><em>Adapted from The Architecture of Marcus Vitruvius Pollio</em>, translated by J. Gwilt</p>

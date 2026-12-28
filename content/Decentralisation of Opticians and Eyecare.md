@@ -23,3 +23,5 @@ Opticians helps you pick out the right glasses or contacts. They:
 
 - Don’t check eyes or give medicine
 - Make sure glasses fit well
+
+![The ophthalmologist looks after the eye, the optician the glasses, the optometrist how well you see.](Images/Diagram%20-%20eyecare.svg)

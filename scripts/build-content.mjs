@@ -45,10 +45,13 @@ const isPublished = (target) => names.has(target.split("#")[0].trim().toLowerCas
 const convertLinks = (text) =>
   text
     .replace(/(!?)\[\[([^\]]+)\]\]/g, (whole, bang, inner) => {
-      const [target, alias] = inner.split("|")
+      const [target, ...rest] = inner.split("|")
+      const alias = rest.length ? rest.join("|") : undefined
       if (bang) {
         if (!IMAGE.test(target)) return ""
         images.add(target.trim())
+        // Quartz loses the folder of an embedded SVG, so write it as an ordinary picture.
+        if (/\.svg$/i.test(target)) return `![${(alias ?? "").replace(/\|\d+$/, "")}](Images/${encodeURI(target.trim())})`
         return whole
       }
       return isPublished(target) ? whole : (alias ?? target.split("#")[0]).trim()

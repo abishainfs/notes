@@ -4,8 +4,12 @@ he understood the intricacies of the work very deeply, especially complicated jo
 
 at the same time, it was also a very intense process. he was extremely single-minded in his way of working, very stubborn, and honestly sometimes quite difficult to work with. once he had decided something about how a thing should be made, it was very hard to move him from that position. there was a lot of friction also, but strangely that friction itself produced good work. many times the process itself felt slightly unstable but somehow the final object would come out with a lot of clarity.
 
+![A tangled line gradually straightens and closes into a clean circle.](Images/Diagram%20-%20friction.svg)
+
 working with jeevaramji and punaram feels very different. the process is less like working with one master craftsman and more like working with a whole workshop ecosystem that has developed over years. in some ways it reminds me more of wegner and johannes hansen. not one singular artisan relationship, but a larger workshop structure with systems, timelines, movement of materials, gaadi logistics between bombay and alibaug, multiple carpenters, polish people, machine operators etc all involved.
 
 because they are based in alibaug also, the rhythm of the process changes. things need more planning beforehand. drawings need to be clearer. sometimes you cannot just stand there and resolve something instantly because material has already moved, or the carpenter working on it that day is someone else entirely. but at the same time, there is stability in that system. scale also becomes possible in a different way. the workshop itself carries knowledge now, not just one person.
 
-both systems produce meaningful work, but through very different kinds of proximity and negotiation between design and making. one feels like an extention of one craftsman’s mind. the other feels like entering into an already existing institution of making and learning how to work with its own rhythm.
+both systems produce meaningful work, but through very different kinds of proximity and negotiation between design and making. one feels like an extention of one craftsman’s mind. the other feels like entering into an already existing institution of making and learning how to work with its own rhythm. 
+
+![Left: one point with everything connected to it, one craftsman's mind. Right: many points connected to each other, a whole workshop.](Images/Diagram%20-%20ways%20of%20making.svg)

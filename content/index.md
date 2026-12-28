@@ -24,7 +24,7 @@ Welcome to Field Notes.
 - [People, Labour and Systems](https://notes.abishai.in/people,-labour-and-systems)
 - [Reflective Digest Notes](https://notes.abishai.in/reflective-digest-notes)
 - [Spirit of Mumbai](https://notes.abishai.in/spirit-of-mumbai)
-- [The Capsule Story](https://notes.abishai.in/the-capsule-story)
+- [The Capsule Story - Drift Chair](https://notes.abishai.in/the-capsule-story---drift-chair)
 - [The Little Dancer Aged Fourteen](https://notes.abishai.in/the-little-dancer-aged-fourteen) <span class="by">CEPT, semester 4</span>
 - [Thinking in Systems, a Reflection](https://notes.abishai.in/thinking-in-systems,-a-reflection) <span class="by">CEPT, semester 9</span>
 - [Ways of Making](https://notes.abishai.in/ways-of-making)

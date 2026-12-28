@@ -2,7 +2,7 @@ Kathleen Lynch · Wiley
 
 ## Highlights
 
-*22 highlights · 3 with notes · last synced 12 Nov 2026*
+*44 highlights · 9 with notes · 1 bookmarks · last synced 3 Dec 2026*
 
 ### Page 1
 
@@ -121,3 +121,127 @@ Kathleen Lynch · Wiley
 > As atomistic market relationships, aligned with and valorized within capitalism
 
 ^p57-0002
+
+> [!hl-yellow] [p. 58](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA58) · 28 Nov 2026
+> These dispositions are exacerbated in neoliberal politics as it is built on the essentialist assumption that human beings are primarily possessive and instrumentally rational individuals, who, while capable of being altruistic, work primarily in ways that are in accordance with their own self-interests (Friedman 2002).
+>
+> **Note:** The philosophy of Ubuntu ("a person is a person through other persons") challenges this. Cross-reference a video on "Life Well Lived" by the Visual Philosopher on YouTube with other notes in here that talk about assumptions about life and why people do what they do
+
+^p58
+
+> [!hl-blue] [p. 59](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA59.w.0.0.0.4) · 28 Nov 2026
+> There is a coldness towards the needy other that is endemic to the logic of capitalism (MacDonald 2011).
+>
+> **Note:** Such a powerful line. It would be worthwhile to try and find an economist who is willing to write with me on care and discuss an interlocute on how care can be made visible in economic terms (because that's how we seem to see everything nowadays) Maybe Amartya Sen or other economists have written on this matter. Would be worth looking up
+
+^p59-0004
+
+> [!hl-blue] [p. 65](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA65.w.0.0.0.4) · 28 Nov 2026
+> Care relations are active in the subaltern world; they are the relations wherein people coproduce each other as human beings. But they operate in a subterranean sphere, without political ‘citizenship’, as they lack a political name and a political voice. Like other cultural residuals, however, they can and do influence current cultural processes (Williams 1977: 122). It is for this reason that they should be claimed, named and made visible intellectually and politically.
+
+^p65-0004
+
+> [!hl-blue] [p. 73](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA73.w.0.0.0.4) · 28 Nov 2026
+> While there is an internal, classed care economy within most wealthy countries, much of care labour supplied to the rich North/West of the world involves mining the care ‘gold’
+
+^p73-0004
+
+> [!hl-blue] [p. 74](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA74) · 28 Nov 2026
+> In the United States, women from Mexico, Central America and the Caribbean account for much of the growth in domestic workers, cleaners, personal care workers and childcare workers since 2000
+
+^p74
+
+> [!hl-blue] [p. 75](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA75.w.0.0.0.3) · 28 Nov 2026
+> The enslavement of women, combining both racism and sexism, preceded the formation of classes and class oppression, while patriarchy as a social system of norms, values, customs and roles preceded capitalism by a few thousand years
+
+^p75-0003
+
+> [!hl-blue] [p. 76](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA76.w.0.0.0.4) · 28 Nov 2026
+> The North Atlantic gender order has its roots in the European colonial period beginning in the later 1400s. Empire building was a highly gendered enterprise
+>
+> **Note:** I remember being highly influenced by the Nordic gender equality paradox paper, which said that in Nordic countries where there's equality of opportunity, women still choose the typically gender-normative roles. Now we know that it's an effect not a cause also shows how personal worldviews can, should, and must change with the introduction of new data. Otherwise you are.... Questionable bank of knowledge (to say the least)
+
+^p76-0004
+
+> [!hl-yellow] [p. 77](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA77.w.0.0.0.2) · 28 Nov 2026
+> Descartes (1991)
+>
+> **Note:** She is indeed talking about Rene Descartes but I don't know why it's quoted as 1991
+
+^p77-0002
+
+> [!hl-blue] [p. 87](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA87) · 28 Nov 2026
+> As ‘care commanders’ (Lynch, Baker and Lyons. 2009: 132–57), men’s political paradigms are less likely to be informed by everyday experiences of attending to the ongoing corporeal and emotional needs of dependent others. As men do not tend to carry the family care-map around in their heads every day, this impacts on their decision-making. Their underlying paradigmatic assumptions are framed by their own relatively, and sometimes entirely, care-free experiences.
+
+^p87
+
+> [!hl-blue] [p. 89](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA89.w.0.0.0.2) · 29 Nov 2026
+> By practising the norms of competitive masculinity, it is inevitable that most men will absorb related capitalist values over time (Hartmann 1979: 21).
+>
+> **Note:** Do further reading on this and understand why he said what he said
+
+^p89-0002
+
+> [!hl-blue] [p. 89](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA89.w.0.0.0.3) · 29 Nov 2026
+> What happens in parallel with living out hegemonic, dominant-led masculinity is the denigration of the qualities associated with its opposite, namely social need and dependency.
+
+^p89-0003
+
+> [!hl-yellow] [p. 92](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA92.w.0.0.0.3) · 29 Nov 2026
+> care was seen as an aberration in the adult human condition, ‘a sign of incompleteness in an adult’, in neoliberal thinking (Moynihan 1973: 17).
+>
+> **Note:** Do some further reading on this and figure out why the author says so
+
+^p92-0003
+
+> [!hl-yellow] [p. 99](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA99.w.0.0.0.1) · 29 Nov 2026
+> If care is to challenge capitalism as a source of ethics and a site of resistance, not only must the capitalist value of profit at all costs be contested, but so too must the deeply gendered and racialized hierarchical social order that underpins it.
+
+^p99-0001
+
+> [!hl-blue] [p. 107](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA107.w.0.0.0.2) · 29 Nov 2026
+> most scholars are not trained to recognize how their domain assumptions influence their theoretical assumptions
+
+^p107-0002
+
+> [!hl-blue] [p. 109](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA109.w.0.0.0.3) · 29 Nov 2026
+> There is an emotional capitalist market paralleling this, where ‘emotions have become entities to be evaluated, inspected, discussed, bargained, quantified and commodified’ (Illouz 2007: 109). This is especially evident in the field of dating, much of which now begins online: the dating sites enable connections/dating to occur where the self is disembodied and textual performance in visual and psychological terms is key to success (Illouz 2007). Outside of sexual relationships, there are extensive markets in the worlds of intimacy emanating from the fields of psychology and psychotherapy
+
+^p109-0003
+
+> [!hl-blue] [p. 112](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA112.w.0.0.0.3) · 29 Nov 2026
+> Yet native knowledges of how to love and care well do exist; they have helped protect people from loneliness, fear and isolation and secure their mental and emotional health, which, in turn, secures their physical health, as these knowledges have done for past generations.
+
+^p112-0003
+
+> [!hl-blue] [p. 113](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA113) · 29 Nov 2026
+> Positive native care knowledges are allowed to die slowly of neglect through lack of research and education. They are replaced by paid professional ‘parenting’ experts from the psychological sciences in particular, supplemented by family therapists, social workers and others with degrees and diplomas granting them the authority to advise on how to love and care.
+
+^p113
+
+> [!hl-yellow] [p. 113](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA113) · 3 Dec 2026
+> Positive native care knowledges are allowed to die slowly of neglect through lack of research and education. They are replaced by paid professional ‘parenting’ experts from the psychological sciences in particular, supplemented by family therapists, social workers and others with degrees and diplomas granting them the authority to advise on how to love and care.
+
+^p113-2
+
+> [!hl-blue] [p. 113](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA113) · 3 Dec 2026
+> Positive native care knowledges are allowed to die slowly of neglect through lack of research and education. They are replaced by paid professional ‘parenting’ experts from the psychological sciences in particular, supplemented by family therapists, social workers and others with degrees and diplomas granting them the authority to advise on how to love and care.
+
+^p113-3
+
+> [!hl-blue] [p. 113](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA113.w.0.0.0.1) · 3 Dec 2026
+> And while love most certainly requires competences, and professional care workers are necessary, the nurturing care that young children or those who are old and lonely need requires more than this.
+
+^p113-0001
+
+> [!hl-blue] [p. 114](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA114.w.0.0.0.4) · 3 Dec 2026
+> Those who cannot care in the idealized way, owing to lack of structurally determined lack of resources, time and/or good health, are judged, leading to deep feelings of blame and inadequacy. Their everyday experiential knowledge of loving and caring is dismissed and replaced by professionalized knowledge
+
+^p114-0004
+
+> [!hl-blue] [p. 114](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA114.w.0.0.0.4) · 3 Dec 2026
+> Those who cannot care in the idealized way, owing to lack of structurally determined lack of resources, time and/or good health, are judged, leading to deep feelings of blame and inadequacy. Their everyday experiential knowledge of loving and caring is dismissed and replaced by professionalized knowledge.
+
+^p114-0004-2
+
+*Bookmarked: [p. 114](https://play.google.com/books/reader?id=MReNPQAAAEAJ&pg=GBS.PA114.w.0.0.0.2)*

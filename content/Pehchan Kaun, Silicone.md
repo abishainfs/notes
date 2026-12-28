@@ -8,6 +8,8 @@ date: 2022-08-11
 
 Like most people, I have a synthetic personality and usually take the shape of my surroundings. Technically, I am known as Polysiloxanes, but people usually call me silicones.
 
+![The same purple material fills a square, a circle and a triangle.](Images/Diagram%20-%20silicone.svg)
+
 I am very important in your life but most people have no idea about my applications!
 
 By combining me with different methyl groups, I can range from a liquid to a hard, plasticky solid. This property of mine is best used for rapid prototyping and mould making.
