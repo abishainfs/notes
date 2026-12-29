@@ -1,6 +1,7 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import { PageTypeDispatcher } from "./quartz/plugins/pageTypes/dispatcher"
 import NotesListConstructor from "./quartz/components/NotesList"
+import DisplayConstructor from "./quartz/components/Display"
 import { componentRegistry } from "./quartz/components/registry"
 import {
   QuartzComponent,
@@ -20,6 +21,7 @@ const instance = (name: string, options?: Record<string, unknown>) =>
 const graph = instance("graph")
 const backlinks = instance("backlinks")
 const notesList = NotesListConstructor()
+const display = DisplayConstructor()
 
 // The home page has no links of its own to draw, so it shows the graph of the whole site.
 const wholeGraph = instance("graph", { localGraph: { depth: -1, scale: 0.8, showTags: false } })
@@ -29,6 +31,7 @@ sideGraph.css = graph.css
 sideGraph.afterDOMLoaded = graph.afterDOMLoaded
 
 for (const page of [layout.defaults, ...Object.values(layout.byPageType)]) {
+  page.footer = display
   if (!page.left?.length) continue
   const rest = page.left.filter((c) => c !== graph && c !== backlinks)
   page.left = [

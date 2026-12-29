@@ -594,7 +594,7 @@ body {
 }
 
 h1, h2, h3, h4 {
-  font-family: "EB Garamond", Georgia, serif;
+  font-family: var(--serif);
 }
 
 .page {
@@ -642,9 +642,8 @@ h1, h2, h3, h4 {
       height: 100vh;
       height: 100dvh;
       margin: 0;
-      padding: 1.3rem 1.3rem 1.3rem;
+      padding: 1.3rem 1rem 1.3rem 0;
       gap: 0;
-      border-left: 1px solid var(--lightgray);
       background: var(--light);
 
       > * { flex: none; }
@@ -658,7 +657,7 @@ h1, h2, h3, h4 {
 // The name of the site, set like the name on abishai.in
 .page-title {
   margin: 0;
-  font: 400 2.5rem/1.1 "EB Garamond", Georgia, serif;
+  font: 400 2.5rem/1.1 var(--serif);
   letter-spacing: 0;
   text-transform: lowercase;
 
@@ -669,14 +668,19 @@ h1, h2, h3, h4 {
 }
 
 @media (min-width: 801px) {
-  .sidebar.left .page-title {
-    padding-bottom: 0.7rem;
-    font-size: 2rem;
-  }
   .sidebar.left .flex-component {
-    padding-bottom: 0.8rem;
+    order: -1;
+    align-items: center;
+    box-sizing: border-box;
+    height: calc(1.5rem + 0.9rem + 1px); // the same line as "home" on the left
+    padding-bottom: 0.9rem;
     border-bottom: 1px solid var(--lightgray);
+
+    > * { margin: 0; }
+    .readermode { height: 1.3rem; }
+    .search-button { min-height: 0; }
   }
+  .sidebar.left .page-title { padding: 1.3rem 0 1.2rem; border-bottom: 1px solid var(--lightgray); }
 }
 
 .search > .search-button {
@@ -687,8 +691,10 @@ h1, h2, h3, h4 {
   background: none;
 
   p {
-    color: var(--secondary);
+    color: var(--dark);
+    font-size: 0.96rem;
     font-weight: 650;
+    line-height: 1.56;
     text-transform: lowercase;
   }
 
@@ -707,8 +713,9 @@ h1, h2, h3, h4 {
     padding-bottom: 0.9rem;
     border-bottom: 1px solid var(--lightgray);
 
+    // Purple is for titles and links. What only goes back or switches is ink.
     a {
-      color: var(--secondary);
+      color: var(--dark);
       font-size: 0.96rem;
       font-weight: 650;
       text-transform: lowercase;
@@ -717,7 +724,8 @@ h1, h2, h3, h4 {
 
   .article-title {
     margin: 2rem 0 0;
-    font: 400 2.5rem/1.12 "EB Garamond", Georgia, serif;
+    color: var(--secondary);
+    font: 400 2.5rem/1.12 var(--serif);
     letter-spacing: 0;
   }
 
@@ -773,7 +781,7 @@ article {
     margin: 2rem 0 2rem 1.4rem;
     padding: 0;
     border: 0;
-    font: 400 1.3rem/1.42 "EB Garamond", Georgia, serif;
+    font: 400 1.3rem/1.42 var(--serif);
   }
 
   hr { margin: 2.6rem 0; }
@@ -788,7 +796,7 @@ article {
 
   > .callout-content > p:first-child {
     margin-top: 0.5rem;
-    font: 400 1.24rem/1.46 "EB Garamond", Georgia, serif;
+    font: 400 1.24rem/1.46 var(--serif);
   }
 }
 
@@ -823,7 +831,7 @@ article {
 
   h3 {
     position: sticky;
-    top: 0;
+    top: -1px;
     margin: 0;
     padding: 0.8rem 0 0.3rem;
     background: var(--light);
@@ -910,14 +918,9 @@ article {
 
 
 #quartz-body footer {
-  padding: 5rem 0 3rem;
+  margin: 0 auto;
+  padding-block: 0 4rem;
   opacity: 1;
-  color: var(--gray);
-  font-size: 0.82rem;
-
-  ul { margin: 0; }
-  p { display: none; }
-  a { color: var(--secondary); font-weight: 400; }
 }
 
 // Home: a list, like "all work" on abishai.in
@@ -992,8 +995,8 @@ body[data-slug="index"] {
     .toc { display: none; }
     .backlinks, .graph, .notes-list { order: 2; flex: 0 0 100%; min-width: 0; }
     .graph { order: 3; }
-    .notes-list { order: 4; overflow: visible; border-top: 1px solid var(--lightgray); }
-    footer { order: 5; padding-block: 3rem; }
+    .notes-list { order: 4; overflow: visible; padding-bottom: 1.5rem; border-top: 1px solid var(--lightgray); }
+    footer { order: 5; padding-block: 2rem 3rem; border-top: 1px solid var(--lightgray); }
 
     .graph > .graph-outer { height: 15rem; }
     .notes-list a.internal { padding: 0.45rem 0; font-size: 0.96rem; }
@@ -1011,4 +1014,172 @@ body[data-slug="index"] {
 
 @media (prefers-reduced-motion: no-preference) {
   article a:not(.tag-link) { transition: none; }
+}
+
+// ================================================================ The display drawer, as on abishai.in
+// Display.tsx puts these classes on <html>. Same names, colours and sizes as there.
+@font-face { font-family: Newsreader; src: url("static/look/newsreader-latin-opsz-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F, U+2190-2199, U+2212; }
+@font-face { font-family: Newsreader; src: url("static/look/newsreader-latin-wght-italic.woff2") format("woff2"); font-weight: 200 800; font-style: italic; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F, U+2190-2199, U+2212; }
+@font-face { font-family: Newsreader; src: url("static/look/newsreader-extra-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0100-0107, U+010C, U+010D, U+0112, U+0113, U+011E, U+011F, U+012A, U+012B, U+0130, U+0131, U+0141-0144, U+014C, U+014D, U+0152, U+0153, U+015E-0161, U+016A, U+016B, U+017D, U+017E, U+20AC, U+20B9; }
+
+html {
+  --serif: "EB Garamond", Georgia, serif;
+  --up: 1.24; // Garamond is small on the body, so it is set this much larger than Inter
+}
+html.face-newsreader { --serif: Newsreader, Georgia, serif; --up: 1.13; }
+html article :is(h1, h2, h3, h4, h5, h6) { font-family: var(--serif); }
+
+@mixin purple($c) {
+  --secondary: #{$c};
+  --tertiary: #{$c};
+  --highlight: color-mix(in srgb, #{$c} 8%, transparent);
+  --textHighlight: color-mix(in srgb, #{$c} 18%, transparent);
+}
+html.hue-violet { @include purple(#8a00eb); }
+html.hue-aubergine { @include purple(#5a2a82); }
+html.hue-periwinkle { @include purple(#5b5bd6); }
+html.hue-ink { @include purple(#262626); }
+
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .hue-shift :is(article a:not(.tag-link), .page-header .article-title, .backlinks a, .toc a, .notes-list [aria-current], footer .next a) {
+    color: transparent;
+    background: linear-gradient(100deg, #4b2bff, #8a00eb 45%, #c0009a) var(--gx, 0) 0 / 100vw 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    text-decoration-color: var(--secondary);
+  }
+  .hue-shift .page-header .article-title { padding-bottom: 0.2em; margin-bottom: -0.2em; } // room for the tail of a g
+}
+@media (forced-colors: active), print {
+  .hue-shift :is(article a, .article-title, .backlinks a, .toc a, .notes-list a, footer a) {
+    color: inherit !important;
+    background: none !important;
+  }
+}
+
+// Everything in the chosen serif
+html.text-serif {
+  --bodyFont: var(--serif);
+
+  body { font-family: var(--serif); }
+  article,
+  .page-listing { font-size: calc(0.96rem * var(--up)); line-height: 1.52; }
+  :is(.search-button p, .breadcrumb-container a) { font-family: var(--serif); font-size: calc(0.96rem * var(--up)); font-weight: 600; line-height: 1.26; }
+  .page-header .content-meta { font-size: calc(0.92rem * var(--up)); line-height: 1.3; }
+  :is(.notes-list, .toc-content, .backlinks) a { font-size: calc(0.84rem * var(--up)); line-height: 1.22; }
+  :is(.notes-list, .toc, .graph, .backlinks) h3 { font-size: calc(0.8rem * var(--up)); line-height: 1.2; }
+  a.internal.tag-link,
+  .callout[data-callout^="hl-"] > .callout-title { font-size: calc(0.8rem * var(--up)); }
+  .callout[data-callout^="hl-"] > .callout-content > p:first-child { font-size: calc(1.04rem * var(--up)); }
+  .next { font-size: calc(0.92rem * var(--up)); }
+  .switches { font-size: calc(0.82rem * var(--up)); }
+  :is(b, strong) { font-weight: 600; }
+}
+
+.grain-everywhere body::after {
+  content: "";
+  position: fixed;
+  z-index: 60;
+  inset: 0;
+  pointer-events: none;
+  background: url("static/look/grain.webp") 0 0 / 170px;
+  opacity: 0.68;
+}
+
+html:is(.filter-overlay, .filter-soft, .filter-lighten) {
+  --light: #f3f3f3;
+
+  &::before,
+  &::after { content: ""; position: fixed; z-index: 80; inset: 0; pointer-events: none; }
+  &::before { background: #808080; mix-blend-mode: saturation; }
+  &::after { z-index: 81; background: #7268ee; mix-blend-mode: overlay; }
+}
+html.filter-soft::after { mix-blend-mode: soft-light; }
+html.filter-lighten::after { mix-blend-mode: lighten; }
+
+// Bottom of the page
+footer {
+  .next { margin: 0; color: var(--gray); font-size: 0.96rem; }
+  .next a { color: var(--secondary); font-weight: 400; }
+}
+
+.switches {
+  margin-top: 4.5rem;
+  color: var(--gray);
+  font-size: 0.78rem;
+
+  summary {
+    width: max-content;
+    padding: 0.35rem 0;
+    list-style: none;
+    cursor: pointer;
+
+    &::-webkit-details-marker { display: none; }
+    &::after { content: " +"; }
+  }
+  &[open] summary::after { content: " −"; }
+
+  .sets { display: flex; flex-wrap: wrap; gap: 0.5rem 2.4rem; padding-top: 0.3rem; }
+  .sets > div { display: flex; align-items: baseline; gap: 0.75rem; }
+
+  button {
+    padding: 0.35rem 0;
+    border: 0;
+    background: none;
+    color: var(--gray);
+    font: inherit;
+    cursor: pointer;
+
+    &[aria-pressed="true"] {
+      color: var(--dark);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.35em;
+    }
+  }
+
+  .sets > :is(.icons, .dots) { align-items: center; }
+  .icons { gap: 0.5rem; }
+  .icons button {
+    display: grid;
+    place-items: center;
+    width: 1.9rem;
+    height: 1.9rem;
+    padding: 0;
+    border-radius: 50%;
+
+    img { width: 1.35rem; height: 1.35rem; margin: 0; }
+    &[aria-pressed="true"] { box-shadow: inset 0 0 0 1px var(--dark); }
+  }
+
+  .sets > .dots { gap: 0.2rem; }
+  .dots span { margin-right: 0.45rem; }
+  .dots button {
+    display: grid;
+    place-items: center;
+    width: 1.7rem;
+    height: 1.7rem;
+    padding: 0;
+
+    &::before { content: ""; width: 0.9rem; height: 0.9rem; border-radius: 50%; background: var(--c); }
+    &[aria-pressed="true"]::before { box-shadow: 0 0 0 2px var(--light), 0 0 0 3px var(--dark); }
+  }
+}
+
+@media (max-width: 800px) {
+  .switches {
+    margin-top: 3rem;
+    :is(button, summary) { padding: 0.6rem 0; }
+    .sets { display: block; }
+    .sets > div > span { width: 4rem; margin-right: 0; }
+  }
+}
+@media print { .switches { display: none; } }
+
+:focus-visible { outline: 2px solid var(--secondary); outline-offset: 3px; }
+
+// Links that leave: the small arrow from abishai.in
+article a.external {
+  .external-icon { display: none; }
+  &:not([href*="abishai.in"])::after { content: "\202F↗"; font-size: 0.82em; }
 }

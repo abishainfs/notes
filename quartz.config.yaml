@@ -18,10 +18,10 @@ configuration:
         gray: "#6e6e6e"          # Muted metadata
         darkgray: "#262626"      # Body text
         dark: "#262626"          # Headings
-        secondary: "#8a00eb"     # Links, active item
-        tertiary: "#6a1fd0"      # Link hover
-        highlight: "rgba(138, 0, 235, 0.06)"
-        textHighlight: "rgba(138, 0, 235, 0.14)"
+        secondary: "#8555f4"     # Links, active item
+        tertiary: "#8555f4"      # Link hover
+        highlight: "rgba(133, 85, 244, 0.08)"
+        textHighlight: "rgba(133, 85, 244, 0.18)"
       darkMode:
         light: "#18181b"
         lightgray: "#2e2e33"
@@ -111,7 +111,7 @@ plugins:
         includeItalic: true
       body:
         name: Inter
-        weights: [400, 500, 600]
+        weights: [400, 500, 650]
         includeItalic: true
       code:
         name: JetBrains Mono
