@@ -138,6 +138,12 @@ fs.writeFileSync(
   fs.readFileSync(path.join(repo, "site-home.md"), "utf8").trimEnd() + list("notes", true) + list("reading", false) + "\n",
 )
 
+// The same list for the side column, see quartz/components/NotesList.tsx
+fs.writeFileSync(
+  path.join(repo, "notes-list.json"),
+  JSON.stringify([...rows].sort(byName).map((r) => ({ file: `${r.name}.md`, own: r.own })), null, 2) + "\n",
+)
+
 for (const image of images) {
   const source = path.join(vault, "Attachments", image)
   if (!fs.existsSync(source)) {

@@ -579,6 +579,9 @@ article p.ofad-source:first-of-type {
 
 // ================================================================ Same type, sizes and colours as abishai.in
 // Writing on the left, a quiet column on the right. Everything below overrides the rules above.
+$column: 38rem;
+$gutter: clamp(1.5rem, 4vw, 4rem);
+
 html {
   font-size: clamp(14px, 0.52vw + 7.6px, 19px);
 }
@@ -604,58 +607,51 @@ h1, h2, h3, h4 {
   padding: 0 1rem;
   gap: 0;
 
-  @media (min-width: 801px) {
-    grid-template-columns: minmax(0, calc(68.5vw - 1rem)) minmax(0, calc(29.5vw - 1rem));
-    grid-template-rows: auto 1fr auto;
-    grid-template-areas:
-      "center side"
-      "center more"
-      "footer more";
-    justify-content: space-between;
-  }
-
   .center,
   footer {
-    max-width: none;
-    margin: 0;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: calc($column + 2 * $gutter);
+    margin: 0 auto;
+    padding-inline: $gutter;
   }
 
+  .sidebar.right { display: none; }
+
   @media (min-width: 801px) {
+    padding: 0;
+    grid-template-columns: minmax(0, 1fr) clamp(15rem, 23vw, 21rem);
+    grid-template-rows: 1fr auto;
+    grid-template-areas:
+      "center side"
+      "footer side";
+
     .center { grid-area: center; }
     footer { grid-area: footer; }
 
-    .sidebar.left,
-    .sidebar.right {
-      position: sticky;
-      height: auto;
-      width: auto;
-      margin: 0;
-      padding: 0;
-      overflow: visible;
-      flex-direction: column;
-      align-self: start;
-    }
-
+    // One screen high: the list of notes scrolls, the rest stays put.
     .sidebar.left {
       grid-area: side;
+      position: sticky;
       top: 0;
       z-index: 2;
-      padding-top: 1.3rem;
+      flex-flow: column nowrap;
+      align-items: stretch;
+      align-self: start;
+      width: auto;
+      height: 100vh;
+      height: 100dvh;
+      margin: 0;
+      padding: 1.3rem 1.3rem 1.3rem;
       gap: 0;
+      border-left: 1px solid var(--lightgray);
       background: var(--light);
-    }
 
-    .sidebar.right {
-      grid-area: more;
-      top: 11.5rem;
-      max-height: calc(100vh - 12rem);
+      > * { flex: none; }
+      > .notes-list { flex: 1 0 9rem; height: 0; }
       overflow-y: auto;
-      padding-top: 2.4rem;
-      gap: 2.6rem;
       scrollbar-width: none;
     }
-
-    .sidebar.right:empty { display: none; }
   }
 }
 
@@ -674,11 +670,11 @@ h1, h2, h3, h4 {
 
 @media (min-width: 801px) {
   .sidebar.left .page-title {
-    order: 0;
-    padding-bottom: 1.5rem;
+    padding-bottom: 0.7rem;
+    font-size: 2rem;
   }
   .sidebar.left .flex-component {
-    padding-bottom: 1.3rem;
+    padding-bottom: 0.8rem;
     border-bottom: 1px solid var(--lightgray);
   }
 }
@@ -817,6 +813,102 @@ article {
 
 .graph > .graph-outer { border-color: var(--lightgray); border-radius: 0; }
 
+// The list of notes: one line each, long titles end in dots and show whole on hover.
+.notes-list {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--lightgray) transparent;
+
+  h3 {
+    position: sticky;
+    top: 0;
+    margin: 0;
+    padding: 0.8rem 0 0.3rem;
+    background: var(--light);
+    color: var(--gray);
+    font: 400 0.82rem/1.4 var(--bodyFont);
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a.internal {
+    display: block;
+    overflow: hidden;
+    padding: 0.16rem 0;
+    color: var(--darkgray);
+    font-size: 0.84rem;
+    font-weight: 400;
+    line-height: 1.4;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    &:hover { color: var(--secondary); }
+
+    &[aria-current] {
+      color: var(--secondary);
+      font-weight: 600;
+    }
+  }
+}
+
+.sidebar .toc {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--lightgray);
+
+  .toc-content,
+  ul.overflow {
+    height: auto;
+    max-height: 15vh;
+    margin: 0;
+    overflow-y: auto;
+  }
+  li { margin: 0; }
+  li.overflow-end { display: none; }
+  .toc-content > li > a { opacity: 0.7; }
+  .toc-content > li > a.in-view { opacity: 1; }
+}
+
+.sidebar .backlinks {
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--lightgray);
+
+  > ul.overflow {
+    height: auto;
+    max-height: 5.2rem;
+    margin: 0.2rem 0 0.7rem;
+    overflow-y: auto;
+
+    > li { margin: 0; }
+    &::after { display: none; }
+  }
+}
+
+.sidebar .graph {
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--lightgray);
+
+  > .graph-outer {
+    height: clamp(8rem, 24vh, 13rem);
+    margin: 0.3rem 0 0;
+    border: 0;
+  }
+
+  // The drawing is never lower than 250px, so centre it when its box is.
+  .graph-container {
+    position: absolute;
+    top: 50%;
+    height: max(100%, 250px);
+    transform: translateY(-50%);
+  }
+}
+
+
 #quartz-body footer {
   padding: 5rem 0 3rem;
   opacity: 1;
@@ -870,23 +962,41 @@ body[data-slug="index"] {
     .external-icon { display: none; }
   }
 
-  // Every note links back to this list, so a map and backlinks say nothing here.
-  .sidebar.right { display: none; }
+  // This page is the list already, so the side column gives its room to the graph.
+  .sidebar .backlinks,
+  .sidebar .toc { display: none; }
+  .sidebar .graph {
+    border-top: 0;
+
+    > .graph-outer {
+      @media (min-width: 801px) { height: calc(100vh - 11.5rem); }
+    }
+  }
 }
 
 @media (max-width: 800px) {
+  // Name and search first, then the writing, then the list and graph.
   .page > #quartz-body {
-    padding: 0 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 0 1.25rem;
 
-    .sidebar.left {
-      flex-wrap: wrap;
-      justify-content: space-between;
-      padding: 1.2rem 0 1.1rem;
-      margin: 0;
-      border-bottom: 1px solid var(--lightgray);
-    }
+    .sidebar.left { display: contents; }
 
-    .sidebar.right { padding: 3rem 0 0; gap: 2.4rem; }
+    .page-title { flex: 1 0 auto; padding: 1.2rem 0 1.1rem; white-space: nowrap; }
+    .flex-component { flex: 0 1 auto; }
+
+    .center, footer { flex: 0 0 100%; padding-inline: 0; }
+    .center { order: 1; border-top: 1px solid var(--lightgray); }
+    .toc { display: none; }
+    .backlinks, .graph, .notes-list { order: 2; flex: 0 0 100%; min-width: 0; }
+    .graph { order: 3; }
+    .notes-list { order: 4; overflow: visible; border-top: 1px solid var(--lightgray); }
+    footer { order: 5; padding-block: 3rem; }
+
+    .graph > .graph-outer { height: 15rem; }
+    .notes-list a.internal { padding: 0.45rem 0; font-size: 0.96rem; }
   }
 
   .page-title { font-size: 2.3rem; }
